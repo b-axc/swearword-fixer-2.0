@@ -1,3 +1,8 @@
+"""
+Fix Four Letter Word
+by Xander Walton
+"""
+
 # declare user input
 user_input = ""
 
